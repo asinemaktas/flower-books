@@ -1,16 +1,18 @@
-/* Kendi projende önce bu renkleri değiştir. */
+/* Paper Studio renk paleti */
 :root {
-  --ana: #17513f;
-  --ana-koyu: #0e3a2c;
-  --vurgu: #f2b632;
-  --vurgu-koyu: #dda01a;
-  --sicak: #c8471b;
-  --acik: #e6f0ea;
-  --yazi: #16211d;
+  --ana: #6B4E83;
+  --ana-koyu: #503760;
+  --vurgu: #CDB4DB;
+  --vurgu-koyu: #B99ACB;
+  --sicak: #A64D73;
+  --acik: #F5E6EC;
+  --yazi: #332B3D;
 
+  /* Bootstrap değişkenleri */
   --bs-body-font-family: "Manrope", sans-serif;
   --bs-body-color: var(--yazi);
-  --bs-link-color-rgb: 23, 81, 63;
+  --bs-body-bg: #FAF7F2;
+  --bs-link-color-rgb: 107, 78, 131;
   --bs-border-radius: 0.6rem;
   --bs-border-radius-lg: 0.6rem;
 }
